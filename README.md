@@ -15,7 +15,7 @@ For the CAD design, I used AutoDesk Fusion to create the structure
 # PCB Design
 For the PCB design, I used KiCad
 
-# Firmware Source Codde
+# Firmware Source Code
 To write the firmware code, I installed Arduino IDE 
 
 Since the target distances is unknown until shortly prior to the run, the firmware code must be easily edited during the day of the competition. 
