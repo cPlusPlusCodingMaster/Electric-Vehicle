@@ -12,7 +12,7 @@ On the rear side of the vehicle is the measuring point. the vehicles's measuring
 
 
 # CAD Design
-For the CAD design, I used AutoDesk Fusion to create the structure 
+For the CAD design, I used AutoDesk Fusion to create two designs. One design includes the whole vehicle prototype, including Chassis dimensions, wheel and motor dimensions, etc. Another design only contains the base and bottle pusher parts required to 3D print. 
 All hardware must be visible...
 
 # PCB Design
